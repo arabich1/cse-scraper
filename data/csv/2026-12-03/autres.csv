@@ -1,0 +1,24 @@
+horodatage,date,heure,creneau_15min,phase_seance,statut_seance_bourse,categorie,symbole,libelle,sous_jacent,statut_valeur,cours_reference,ouverture,dernier_cours,plus_haut,plus_bas,variation_pct,quantite_titres,volume_mad,nb_transactions,achat_prix,achat_quantite,vente_prix,vente_quantite,echeance,cours_compensation,positions_ouvertes
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AADHA,DA ADH 1/1 2008,,NT,38,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AATHA,DA ATH 1/3 1999,,NT,98.15,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AATHB,DA ATH 1/1 2008,,NT,58.89,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ABCIA,DA BCI 1/5 2006,,NT,121,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ABOAA,DA BOA 2/7 1996,,NT,54.28,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ABOAB,DA BOA 1/10 2000,,NT,19,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ABOAG,DA BANK OF AFRICA 1/43 2026,,NT,4.41,,,,,,,,,4.19,22,4.19,27,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ACRSA,DA CRS 1/5 2007,,NT,3.7,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ADISA,DA DIS 1/5 1999,,S,5.25,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ADRIA,DA DRI 1/10 2006,,NT,398,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AIBCA,DA IBC 1/1 2001,,NT,49.9,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ALHMA,DA LHM 8/3 2007,,NT,4253,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AMLEA,DA MLE 1/4 1999,,NT,88.78,,,,,,,,,,,100,4,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ANEJA,DA NEJ 1/5 2000,,NT,1208,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ANEJB,DA NEJ 1/10 2006,,NT,604.1,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AOULA,DA OUL 7/3 1999,,NT,2480,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AOULB,DA OUL 2/1 2006,,NT,2126,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,AREBA,DA REB 4/1 2001,,NT,352,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Droit,ASOTA,DA SOT 1/5 2005,,NT,63.39,,,,,,,,,,,,,,,
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Dérivé,FMASI20DEC26,MASI20 FUTURE DEC26,MASI20,NT,1236.6,,,,,0,,,0,1221.7,60,1230.5,60,2026-12-18,0,2280
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Dérivé,FMASI20MAR27,MASI20 FUTURE MAR27,MASI20,NT,1233.7,,,,,0,,,0,1227.3,50,1237,100,2027-03-19,0,1731
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Dérivé,FMASI20JUI27,MASI20 FUTURE JUI27,MASI20,NT,1231,,,,,0,,,0,1228.1,40,1239.3,40,2027-06-18,0,981
+2026-12-03 09:54:36,2026-12-03,09:54:36,09:45,Séance continue,open,Dérivé,FMASI20SEP27,MASI20 FUTURE SEP27,MASI20,NT,1228.7,,,,,0,,,0,1216.4,60,1229.6,30,2027-09-17,0,269
